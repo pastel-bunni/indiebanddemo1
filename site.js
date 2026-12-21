@@ -5,9 +5,9 @@ var BAND = {
   heroPhoto: { label: "Band photo", img: "" },
   latest: { title: "AlbumName", year: "2026", note: "Album Description", img: "", url: "#" },
   news: [
-    { date: "18 Dec", title: "New merch is out now", text: "Tote bags, patches and posters at shows and online." },
-    { date: "2 Dec", title: "Winter session recorded", text: "We spent a weekend recording live in a church hall." },
-    { date: "20 Nov", title: "Spring tour announced", text: "Six dates across the UK, with more to come." }
+    { date: "18 Dec", title: "New merch is out now", text: "lorem ipsum dolor sit amet." },
+    { date: "2 Dec", title: "Winter session recorded", text: "lorem ipsum dolor sit amet." },
+    { date: "20 Nov", title: "Spring tour announced", text: "lorem ipsum dolor sit amet." }
   ],
   albums: [
     { title: "Album", year: "2026", img: "", url: "https://pastel-bunni.github.io" },
