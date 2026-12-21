@@ -4,22 +4,22 @@ var BAND = {
   tagline: "Warm songs for slow mornings and long drives home.",
   sticker: "new album out now",
   heroPhoto: { label: "Band photo", img: "" },
-  latest: { title: "Kettle Songs", year: "2026", note: "Ten songs about home, moving out and coming back.", img: "", url: "#" },
+  latest: { title: "AlbumName", year: "2026", note: "Album Description", img: "", url: "#" },
   news: [
     { date: "18 Dec", title: "New merch is out now", text: "Tote bags, patches and posters at shows and online." },
     { date: "2 Dec", title: "Winter session recorded", text: "We spent a weekend recording live in a church hall." },
     { date: "20 Nov", title: "Spring tour announced", text: "Six dates across the UK, with more to come." }
   ],
   albums: [
-    { title: "Kettle Songs", year: "2026", img: "", url: "#" },
-    { title: "Porch Light", year: "2025", img: "", url: "#" },
-    { title: "First Rehearsal", year: "2024", img: "", url: "#" }
+    { title: "Album", year: "2026", img: "", url: "#" },
+    { title: "Album", year: "2025", img: "", url: "#" },
+    { title: "Album", year: "2024", img: "", url: "#" }
   ],
   shows: [
-    { day: "14", month: "Feb", year: "2027", venue: "The Little Room", city: "Brighton", url: "#" },
-    { day: "6", month: "Mar", year: "2027", venue: "Corner Cafe", city: "Bristol", url: "#" },
-    { day: "22", month: "Mar", year: "2027", venue: "St Mary's Hall", city: "Leeds", sold: true },
-    { day: "9", month: "Apr", year: "2027", venue: "The Old Library", city: "Glasgow", url: "#" }
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" },
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" },
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", sold: true },
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" }
   ],
   about: "yourname started when four friends kept turning up to the same open mic night and decided to bring their own chairs. We write slow, warm songs with two guitars, a cello and plenty of harmonies, and we play best in small rooms where everyone can hear the tea cups.",
   bandPhoto: { label: "Band photo", img: "" },
