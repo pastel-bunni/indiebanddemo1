@@ -3,7 +3,7 @@ var BAND = {
   tagline: "",
   sticker: "new album out now",
   heroPhoto: { label: "Band photo", img: "" },
-  latest: { title: "AlbumName", year: "2026", note: "Album Description", img: "", url: "#" },
+  latest: { title: "AlbumName", year: "2026", note: "Album Description", img: "", url: "https://pastel-bunni.github.io" },
   news: [
     { date: "18 Dec", title: "New merch is out now", text: "lorem ipsum dolor sit amet." },
     { date: "2 Dec", title: "Winter session recorded", text: "lorem ipsum dolor sit amet." },
