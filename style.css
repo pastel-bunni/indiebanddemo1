@@ -18,7 +18,7 @@ h2::before,.ptitle::before,.tape::before{content:"";position:absolute;top:-12px;
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:22px 0 6px}
 nav a{background:var(--paper);padding:6px 20px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:2px 3px 0 var(--sh);transition:transform .2s,background .2s}
 nav a:nth-child(odd){transform:rotate(-1.5deg)}nav a:nth-child(even){transform:rotate(1.2deg)}
-nav a:hover{background:var(--butter);transform:rotate(0) translateY(-2px)}
+nav a:hover{background:var(--butter)}
 
 .lift{filter:drop-shadow(5px 6px 0 var(--sh))}
 .scrap{background:linear-gradient(rgba(47,85,64,.55),rgba(47,85,64,.55)),url("crochet-tiled.jpg") 0 0/260px auto repeat,var(--moss2);color:var(--cream);border-radius:28px;outline:3px dashed rgba(239,230,208,.5);outline-offset:-14px;padding:clamp(40px,6vw,70px) clamp(34px,5vw,62px)}
@@ -27,7 +27,7 @@ nav a:hover{background:var(--butter);transform:rotate(0) translateY(-2px)}
 h1{font-size:clamp(3.2rem,12vw,6.2rem);color:var(--butter);letter-spacing:-.01em;overflow-wrap:anywhere}
 .tag{margin:16px 0 24px;font-size:1.35rem;max-width:26ch}
 .btn{display:inline-block;background:var(--ink);color:var(--paper);font:600 1.1rem "Fredoka",sans-serif;padding:11px 28px;border-radius:999px;border:0;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-3px);background:var(--tomato)}
+.btn:hover{background:var(--tomato)}
 .heroArt{position:relative;transform:rotate(3deg);margin-left:-26px;max-width:340px;width:100%;justify-self:center}
 .sticker{position:absolute;right:-14px;top:-26px;width:106px;height:106px;border-radius:50%;background:var(--butter);border:3px dashed var(--ink);display:grid;place-items:center;text-align:center;font-size:1.45rem;line-height:1;padding:12px;transform:rotate(12deg);z-index:3}
 
@@ -50,7 +50,7 @@ h1{font-size:clamp(3.2rem,12vw,6.2rem);color:var(--butter);letter-spacing:-.01em
 .note:nth-child(3n){background:var(--sage);transform:rotate(-.7deg)}
 .note time{font-size:1.45rem;color:var(--ink)}
 .note b{display:block;font:600 1.25rem "Fredoka",sans-serif;margin:2px 0 4px}
-.note:hover,.rec:hover,.member:hover{transform:rotate(0) translateY(-3px)}
+
 
 .records{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
 .rec:nth-child(1){transform:rotate(-2.2deg)}.rec:nth-child(2){transform:rotate(1.4deg) translateY(10px)}.rec:nth-child(3){transform:rotate(2.2deg)}
@@ -83,10 +83,10 @@ footer{text-align:center;padding:60px 0 50px}
 .socials i{display:grid;place-items:center;width:72px;height:54px;border-radius:14px;font:600 1.7rem "Fredoka",sans-serif;font-style:normal;box-shadow:3px 4px 0 var(--sh);transition:transform .2s}
 .socials li:nth-child(5n+1) i{background:var(--butter);transform:rotate(-3deg)}.socials li:nth-child(5n+2) i{background:var(--sky);transform:rotate(2deg)}
 .socials li:nth-child(5n+3) i{background:var(--blush);transform:rotate(-2deg)}.socials li:nth-child(5n+4) i{background:var(--sage);transform:rotate(3deg)}.socials li:nth-child(5n) i{background:var(--lilac);transform:rotate(-1deg)}
-.socials a:hover i{transform:rotate(0) translateY(-3px)}
+
 footer p{margin:4px 0}
 
-/* dark wool theme */
+
 h2,.ptitle,nav a,.polaroid,.paper,.note,.ticket,.mail,.sticker{color:var(--ink)}
 .note,.mail,.paper{outline:2px dashed rgba(31,42,34,.28);outline-offset:-9px}
 .scrap .btn{background:var(--butter);color:var(--ink)}
@@ -107,3 +107,16 @@ nav a[aria-current]{background:var(--butter)}
 .ptitle{margin-top:34px}
 
 .scrap h1{white-space:nowrap}
+
+@keyframes wiggle{
+0%{scale:1;translate:0 0;rotate:0deg}
+20%{scale:1.1;translate:0 -9px;rotate:-4deg}
+40%{scale:1.1;translate:0 -9px;rotate:3.5deg}
+60%{scale:1.08;translate:0 -7px;rotate:-2deg}
+80%{scale:1.06;translate:0 -5px;rotate:1deg}
+100%{scale:1.05;translate:0 -4px;rotate:0deg}}
+@media (prefers-reduced-motion:no-preference){
+nav a,.btn{transition:scale .3s ease,translate .3s ease,background .2s}
+.note,.polaroid,.ticket,.socials i{transition:scale .3s ease,translate .3s ease}
+nav a:hover,nav a:focus-visible,.btn:hover,.btn:focus-visible,.note:hover,.polaroid:hover,.ticket:hover,.socials a:hover i,.socials a:focus-visible i{transition:background .2s;animation:wiggle .7s ease;scale:1.05;translate:0 -4px}
+}
