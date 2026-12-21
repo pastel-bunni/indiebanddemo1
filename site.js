@@ -1,4 +1,3 @@
-/* ========== EDIT THIS BLOCK ========== */
 var BAND = {
   name: "yourname",
   tagline: "Warm songs for slow mornings and long drives home.",
@@ -11,28 +10,28 @@ var BAND = {
     { date: "20 Nov", title: "Spring tour announced", text: "Six dates across the UK, with more to come." }
   ],
   albums: [
-    { title: "Album", year: "2026", img: "", url: "#" },
-    { title: "Album", year: "2025", img: "", url: "#" },
-    { title: "Album", year: "2024", img: "", url: "#" }
+    { title: "Album", year: "2026", img: "", url: "https://pastel-bunni.github.io" },
+    { title: "Album", year: "2025", img: "", url: "https://pastel-bunni.github.io" },
+    { title: "Album", year: "2024", img: "", url: "https://pastel-bunni.github.io" }
   ],
   shows: [
-    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" },
-    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" },
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" },
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" },
     { day: "day", month: "month", year: "year", venue: "venue", city: "city", sold: true },
-    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "#" }
+    { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" }
   ],
   about: "yourname started when four friends kept turning up to the same open mic night and decided to bring their own chairs. We write slow, warm songs with two guitars, a cello and plenty of harmonies, and we play best in small rooms where everyone can hear the tea cups.",
   bandPhoto: { label: "Band photo", img: "" },
   members: [
-    { name: "Alex", role: "vocals, guitar", img: "" },
-    { name: "Sam", role: "guitar, harmonies", img: "" },
-    { name: "Robin", role: "cello", img: "" },
-    { name: "Jo", role: "drums, shakers", img: "" }
+    { name: "Steve1", role: "instrument", img: "" },
+    { name: "Steve2", role: "instrument", img: "" },
+    { name: "Steve3", role: "instrument", img: "" },
+    { name: "Steve4", role: "instrument", img: "" }
   ],
-  copy: "yourname. Made with tea and tape.",
+  copy: "© 2026 yourband. portfolio entry 4 me :3",
   socials: [
-    { name: "Instagram", url: "#" }, { name: "Spotify", url: "#" }, { name: "Bandcamp", url: "#" },
-    { name: "YouTube", url: "#" }, { name: "TikTok", url: "#" }
+    { name: "Instagram", url: "https://pastel-bunni.github.io" }, { name: "Spotify", url: "https://pastel-bunni.github.io" }, { name: "Bandcamp", url: "https://pastel-bunni.github.io" },
+    { name: "YouTube", url: "https://pastel-bunni.github.io" }, { name: "TikTok", url: "https://pastel-bunni.github.io" }
   ]
 };
 /* ===================================== */
