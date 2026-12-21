@@ -7,7 +7,7 @@ var BAND = {
   news: [
     { date: "18 Dec", title: "New merch is out now", text: "lorem ipsum dolor sit amet." },
     { date: "2 Dec", title: "Winter session recorded", text: "lorem ipsum dolor sit amet." },
-    { date: "20 Nov", title: "Spring tour announced", text: "lorem ipsum dolor sit amet." }
+    { date: "day month Nov", title: "Spring tour announced", text: "lorem ipsum dolor sit amet." }
   ],
   albums: [
     { title: "Album", year: "2026", img: "", url: "https://pastel-bunni.github.io" },
@@ -20,7 +20,7 @@ var BAND = {
     { day: "day", month: "month", year: "year", venue: "venue", city: "city", sold: true },
     { day: "day", month: "month", year: "year", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" }
   ],
-  about: "yourname started when four friends kept turning up to the same open mic night and decided to bring their own chairs. We write slow, warm songs with two guitars, a cello and plenty of harmonies, and we play best in small rooms where everyone can hear the tea cups.",
+  about: "yourname about section/description.",
   bandPhoto: { label: "Band photo", img: "" },
   members: [
     { name: "Steve1", role: "instrument", img: "" },
@@ -28,7 +28,7 @@ var BAND = {
     { name: "Steve3", role: "instrument", img: "" },
     { name: "Steve4", role: "instrument", img: "" }
   ],
-  copy: "yourband ~ portfolio entry 4 me :3",
+  copy: "yourname ~ portfolio entry 4 me :3",
   socials: [
     { name: "Instagram", url: "https://pastel-bunni.github.io" }, { name: "Spotify", url: "https://pastel-bunni.github.io" }, { name: "Bandcamp", url: "https://pastel-bunni.github.io" },
     { name: "YouTube", url: "https://pastel-bunni.github.io" }, { name: "TikTok", url: "https://pastel-bunni.github.io" }
