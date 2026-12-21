@@ -1,6 +1,6 @@
 var BAND = {
   name: "yourname",
-  tagline: "Warm songs for slow mornings and long drives home.",
+  tagline: "",
   sticker: "new album out now",
   heroPhoto: { label: "Band photo", img: "" },
   latest: { title: "AlbumName", year: "2026", note: "Album Description", img: "", url: "#" },
