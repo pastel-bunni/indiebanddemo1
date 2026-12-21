@@ -105,3 +105,5 @@ footer{color:var(--cream)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 nav a[aria-current]{background:var(--butter)}
 .ptitle{margin-top:34px}
+
+.scrap h1{white-space:nowrap}
