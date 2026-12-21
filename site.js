@@ -28,7 +28,7 @@ var BAND = {
     { name: "Steve3", role: "instrument", img: "" },
     { name: "Steve4", role: "instrument", img: "" }
   ],
-  copy: "yourband. portfolio entry 4 me :3",
+  copy: "yourband ~ portfolio entry 4 me :3",
   socials: [
     { name: "Instagram", url: "https://pastel-bunni.github.io" }, { name: "Spotify", url: "https://pastel-bunni.github.io" }, { name: "Bandcamp", url: "https://pastel-bunni.github.io" },
     { name: "YouTube", url: "https://pastel-bunni.github.io" }, { name: "TikTok", url: "https://pastel-bunni.github.io" }
