@@ -49,7 +49,17 @@ var BAND = {
   var page = document.body.getAttribute("data-page");
   document.title = (page ? page + " \u2013 " : "") + BAND.name;
 
-  set("band", function (el) { el.textContent = BAND.name; });
+  function fitName(el) {
+    el.style.fontSize = "";
+    var fs = parseFloat(getComputedStyle(el).fontSize);
+    while (el.scrollWidth > el.clientWidth && fs > 20) { fs -= 2; el.style.fontSize = fs + "px"; }
+  }
+  set("band", function (el) {
+    el.textContent = BAND.name;
+    fitName(el);
+    if (document.fonts) document.fonts.ready.then(function () { fitName(el); });
+    window.addEventListener("resize", function () { fitName(el); });
+  });
   set("tagline", function (el) { el.textContent = BAND.tagline; });
   set("sticker", function (el) { el.textContent = BAND.sticker; });
   set("heroPhoto", function (el) { el.innerHTML = art(BAND.heroPhoto, 0, "tall", BAND.heroPhoto.label); });
